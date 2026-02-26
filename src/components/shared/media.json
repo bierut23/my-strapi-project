@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_shared_media",
+  "info": {
+    "displayName": "Media",
+    "icon": "file-video",
+    "description": "Uniwersalny komponent do wyświetlania obrazów i filmów"
+  },
+  "options": {},
+  "attributes": {
+    "file": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "videos"
+      ]
+    },
+    "alt": {
+      "type": "string",
+      "required": false,
+      "maxLength": 255,
+      "description": "Tekst alternatywny dla obrazów i filmów"
+    },
+    "caption": {
+      "type": "text",
+      "required": false,
+      "maxLength": 500,
+      "description": "Podpis do obrazu lub filmu"
+    },
+    "autoplay": {
+      "type": "boolean",
+      "default": true,
+      "required": false,
+      "description": "Automatyczne odtwarzanie filmów"
+    },
+    "loop": {
+      "type": "boolean",
+      "default": true,
+      "required": false,
+      "description": "Zapętlanie filmów"
+    },
+    "showControls": {
+      "type": "boolean",
+      "default": false,
+      "required": false,
+      "description": "Pokazywanie kontrolek wideo"
+    }
+  }
+}
+

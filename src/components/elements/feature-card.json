@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_elements_feature_cards",
+  "info": {
+    "displayName": "Karta z cechą",
+    "icon": "star",
+    "description": "Mała karta opisująca jedną cechę lub korzyść"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "content": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

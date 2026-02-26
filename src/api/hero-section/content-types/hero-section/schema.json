@@ -1,0 +1,69 @@
+{
+  "kind": "singleType",
+  "collectionName": "hero_sections",
+  "info": {
+    "singularName": "hero-section",
+    "pluralName": "hero-sections",
+    "displayName": "Sekcja Hero",
+    "description": "Zarządzanie treścią dla głównej sekcji na stronie głównej"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "default": "Podkarpackie",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "default": "Okna, drzwi, rolety i bramy garażowe —",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "sprzedaż i montaż z gwarancją jakości",
+      "required": true
+    },
+    "paragraph": {
+      "type": "text",
+      "default": "Kompleksowa obsługa od doradztwa po montaż. Energooszczędne rozwiązania, ciepły montaż, atrakcyjne ceny.",
+      "required": true
+    },
+    "primaryButtonText": {
+      "type": "string",
+      "default": "Bezpłatny pomiar",
+      "required": true
+    },
+    "secondaryButtonText": {
+      "type": "string",
+      "default": "Poznaj ofertę",
+      "required": true
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "warmMontazTitle": {
+      "type": "string",
+      "default": "Ciepły montaż = komfort + oszczędność"
+    },
+    "warmMontazContent": {
+      "type": "text",
+      "default": "Taśmy paroprzepuszczalne i paroszczelne, profile XPS i poszerzenia z klinarytu — gwarancja szczelności."
+    },
+    "featureCards": {
+      "type": "component",
+      "component": "elements.feature-card",
+      "repeatable": true,
+      "min": 4,
+      "max": 4
+    }
+  }
+}

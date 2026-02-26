@@ -1,0 +1,76 @@
+{
+  "kind": "collectionType",
+  "collectionName": "offices",
+  "info": {
+    "singularName": "office",
+    "pluralName": "offices",
+    "displayName": "Biuro Handlowe",
+    "description": "Biura handlowe firmy"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "city": {
+      "type": "string",
+      "required": true,
+      "default": "Rzeszów"
+    },
+    "address": {
+      "type": "string",
+      "required": true,
+      "default": "ul. Kopisto 4"
+    },
+    "phone": {
+      "type": "string",
+      "required": true,
+      "default": "+48 17 862 30 32"
+    },
+    "email": {
+      "type": "email"
+    },
+    "hours": {
+      "type": "string",
+      "required": true,
+      "default": "pon–pt 9:00–17:00"
+    },
+    "latitude": {
+      "type": "decimal",
+      "required": true,
+      "default": 50.0288
+    },
+    "longitude": {
+      "type": "decimal",
+      "required": true,
+      "default": 22.01208
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text",
+      "default": "Wprowadź krótki opis tego biura, np. jakie produkty można w nim zobaczyć."
+    },
+    "phone_sales": {
+      "type": "string",
+      "default": "+48 123 456 789"
+    },
+    "phone_secondary": {
+      "type": "string",
+      "default": "+48 987 654 321"
+    },
+    "testimonial_text": {
+      "type": "text",
+      "default": "Wpisz treść opinii klienta dotyczącej tego oddziału. Pamiętaj o cudzysłowach."
+    },
+    "testimonial_author": {
+      "type": "string",
+      "default": "Jan Kowalski"
+    }
+  }
+}
